@@ -27,7 +27,7 @@ A professional React+Vite application that generates creative stories using Goog
 
 1. **Clone/Extract the project**:
    ```bash
-   cd MYTH-WAVER
+   cd Project-Dev
    ```
 
 2. **Install dependencies**:
@@ -37,7 +37,7 @@ A professional React+Vite application that generates creative stories using Goog
 
 3. **Set up API Key**:
    - Get a valid Google Gemini API key from [Google AI Studio](https://aistudio.google.com/)
-   - Update the `.env` file with your API key:
+   - Create a `.env` file in the root directory with your API key:
    ```
    VITE_API_KEY=your_actual_api_key_here
    ```
@@ -80,6 +80,7 @@ The app uses Google's Gemini 1.5 Flash model to generate stories. Each story gen
 - `npm run build`: Build for production
 - `npm run preview`: Preview production build
 - `npm run lint`: Run ESLint
+
 ### MIT License Summary
 - ✅ Commercial use
 - ✅ Modification
@@ -102,8 +103,3 @@ I'm passionate about collaborating on innovative projects and sharing knowledge 
 
 <p>For questions or support, please open an issue on the repository.</p>
 </div>
-
-
-
-
-
